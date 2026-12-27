@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "agentLatest": "2.0.6",
+  "agentLatest": "2.1.0",
   "tutorials": {
     "gesture_recording": {
       "videoId": "9Oy_GG5JbKM",
@@ -41,7 +41,7 @@
       "status": "earlier"
     },
     "whats_new_1_2_0": {
-      "videoId": "t8RpE5ADdgI",
+      "videoId": "InA2Gk2wZ4E",
       "status": "current"
     }
   }
